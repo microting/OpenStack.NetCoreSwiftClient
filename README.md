@@ -43,6 +43,7 @@ This project has adopted the [Microting Open Source Code of Conduct](https://www
 
 The MIT License (MIT)
 
+Copyright (c) 2018 Jean Collas  
 Copyright (c) 2007-2019 Microting A/S
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
